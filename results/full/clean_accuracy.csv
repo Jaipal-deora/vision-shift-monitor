@@ -1,0 +1,2 @@
+tag,seed,epochs,train_images,test_images,device,train_seconds,clean_test_accuracy
+full,0,30,50000,10000,cuda,1747,0.9376

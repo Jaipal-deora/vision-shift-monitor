@@ -1,0 +1,32 @@
+{"tag": "full", "device": "cuda", "epochs": 30, "seed": 0, "train_images": 50000, "test_images": 10000, "batch_size": 128, "max_lr": 0.1, "event": "train_start", "level": "info", "timestamp": "2026-12-11T16:47:31.240949Z"}
+{"epoch": 1, "train_loss": 1.5499, "test_acc": 0.5149, "lr": 0.0069, "seconds": 50.9, "event": "epoch", "level": "info", "timestamp": "2026-12-11T16:48:22.162828Z"}
+{"epoch": 2, "train_loss": 1.0569, "test_acc": 0.6536, "lr": 0.01524, "seconds": 52.2, "event": "epoch", "level": "info", "timestamp": "2026-12-11T16:49:14.364988Z"}
+{"epoch": 3, "train_loss": 0.8318, "test_acc": 0.7038, "lr": 0.02801, "seconds": 53.9, "event": "epoch", "level": "info", "timestamp": "2026-12-11T16:50:08.244589Z"}
+{"epoch": 4, "train_loss": 0.6887, "test_acc": 0.7568, "lr": 0.04368, "seconds": 59.3, "event": "epoch", "level": "info", "timestamp": "2026-12-11T16:51:07.545353Z"}
+{"epoch": 5, "train_loss": 0.6035, "test_acc": 0.7193, "lr": 0.06036, "seconds": 58.4, "event": "epoch", "level": "info", "timestamp": "2026-12-11T16:52:05.915588Z"}
+{"epoch": 6, "train_loss": 0.5321, "test_acc": 0.8096, "lr": 0.07602, "seconds": 58.7, "event": "epoch", "level": "info", "timestamp": "2026-12-11T16:53:04.582358Z"}
+{"epoch": 7, "train_loss": 0.4841, "test_acc": 0.821, "lr": 0.08879, "seconds": 58.1, "event": "epoch", "level": "info", "timestamp": "2026-12-11T16:54:02.671098Z"}
+{"epoch": 8, "train_loss": 0.4464, "test_acc": 0.752, "lr": 0.09712, "seconds": 58.7, "event": "epoch", "level": "info", "timestamp": "2026-12-11T16:55:01.405965Z"}
+{"epoch": 9, "train_loss": 0.4169, "test_acc": 0.8398, "lr": 0.1, "seconds": 59.0, "event": "epoch", "level": "info", "timestamp": "2026-12-11T16:56:00.449724Z"}
+{"epoch": 10, "train_loss": 0.3873, "test_acc": 0.8395, "lr": 0.09944, "seconds": 59.1, "event": "epoch", "level": "info", "timestamp": "2026-12-11T16:56:59.501058Z"}
+{"epoch": 11, "train_loss": 0.3648, "test_acc": 0.8376, "lr": 0.09777, "seconds": 58.8, "event": "epoch", "level": "info", "timestamp": "2026-12-11T16:57:58.308635Z"}
+{"epoch": 12, "train_loss": 0.3549, "test_acc": 0.8364, "lr": 0.09504, "seconds": 58.5, "event": "epoch", "level": "info", "timestamp": "2026-12-11T16:58:56.815856Z"}
+{"epoch": 13, "train_loss": 0.3383, "test_acc": 0.8518, "lr": 0.0913, "seconds": 59.2, "event": "epoch", "level": "info", "timestamp": "2026-12-11T16:59:55.991094Z"}
+{"epoch": 14, "train_loss": 0.333, "test_acc": 0.8345, "lr": 0.08664, "seconds": 59.1, "event": "epoch", "level": "info", "timestamp": "2026-12-11T17:00:55.088384Z"}
+{"epoch": 15, "train_loss": 0.3187, "test_acc": 0.8535, "lr": 0.08116, "seconds": 59.1, "event": "epoch", "level": "info", "timestamp": "2026-12-11T17:01:54.209428Z"}
+{"epoch": 16, "train_loss": 0.3033, "test_acc": 0.8471, "lr": 0.07498, "seconds": 58.4, "event": "epoch", "level": "info", "timestamp": "2026-12-11T17:02:52.590905Z"}
+{"epoch": 17, "train_loss": 0.2895, "test_acc": 0.7784, "lr": 0.06825, "seconds": 58.9, "event": "epoch", "level": "info", "timestamp": "2026-12-11T17:03:51.531966Z"}
+{"epoch": 18, "train_loss": 0.28, "test_acc": 0.8659, "lr": 0.06111, "seconds": 59.0, "event": "epoch", "level": "info", "timestamp": "2026-12-11T17:04:50.566787Z"}
+{"epoch": 19, "train_loss": 0.2663, "test_acc": 0.8835, "lr": 0.05372, "seconds": 58.7, "event": "epoch", "level": "info", "timestamp": "2026-12-11T17:05:49.257583Z"}
+{"epoch": 20, "train_loss": 0.2539, "test_acc": 0.8731, "lr": 0.04624, "seconds": 58.4, "event": "epoch", "level": "info", "timestamp": "2026-12-11T17:06:47.708016Z"}
+{"epoch": 21, "train_loss": 0.2392, "test_acc": 0.8821, "lr": 0.03886, "seconds": 58.8, "event": "epoch", "level": "info", "timestamp": "2026-12-11T17:07:46.521221Z"}
+{"epoch": 22, "train_loss": 0.2189, "test_acc": 0.8828, "lr": 0.03172, "seconds": 58.7, "event": "epoch", "level": "info", "timestamp": "2026-12-11T17:08:45.261753Z"}
+{"epoch": 23, "train_loss": 0.1951, "test_acc": 0.8887, "lr": 0.02498, "seconds": 58.5, "event": "epoch", "level": "info", "timestamp": "2026-12-11T17:09:43.776732Z"}
+{"epoch": 24, "train_loss": 0.166, "test_acc": 0.9086, "lr": 0.01881, "seconds": 58.2, "event": "epoch", "level": "info", "timestamp": "2026-12-11T17:10:41.970625Z"}
+{"epoch": 25, "train_loss": 0.1368, "test_acc": 0.9129, "lr": 0.01333, "seconds": 58.6, "event": "epoch", "level": "info", "timestamp": "2026-12-11T17:11:40.587076Z"}
+{"epoch": 26, "train_loss": 0.1059, "test_acc": 0.9248, "lr": 0.00868, "seconds": 59.1, "event": "epoch", "level": "info", "timestamp": "2026-12-11T17:12:39.725820Z"}
+{"epoch": 27, "train_loss": 0.0739, "test_acc": 0.93, "lr": 0.00494, "seconds": 58.9, "event": "epoch", "level": "info", "timestamp": "2026-12-11T17:13:38.604317Z"}
+{"epoch": 28, "train_loss": 0.0459, "test_acc": 0.9353, "lr": 0.00222, "seconds": 58.6, "event": "epoch", "level": "info", "timestamp": "2026-12-11T17:14:37.186831Z"}
+{"epoch": 29, "train_loss": 0.0335, "test_acc": 0.9369, "lr": 0.00056, "seconds": 58.3, "event": "epoch", "level": "info", "timestamp": "2026-12-11T17:15:35.483936Z"}
+{"epoch": 30, "train_loss": 0.0284, "test_acc": 0.9376, "lr": 0.0, "seconds": 58.5, "event": "epoch", "level": "info", "timestamp": "2026-12-11T17:16:34.022547Z"}
+{"checkpoint": "checkpoints/full_resnet18.pt", "tag": "full", "seed": 0, "epochs": 30, "train_images": 50000, "test_images": 10000, "device": "cuda", "train_seconds": 1747, "clean_test_accuracy": 0.9376, "event": "train_done", "level": "info", "timestamp": "2026-12-11T17:16:38.730768Z"}
