@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+data/*
+!data/.gitkeep
+checkpoints/
+*.pt
+*.pth
+*.npy
+*.npz
+guide/

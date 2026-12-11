@@ -1,0 +1,12 @@
+seed: 0
+model: {
+  arch: resnet18,
+  num_classes: 10
+}
+train: {
+  epochs: 30,
+  batch_size: 128,
+  lr: 0.1,
+  momentum: 0.9,
+  weight_decay: 5.0e-4
+}
