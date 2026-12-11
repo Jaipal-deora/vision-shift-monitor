@@ -75,7 +75,7 @@ def fit(cfg:dict, tag:str, epochs:int|None=None, subset:int|None=None) -> dict:
 
     out_dir = Path(cfg["results_dir"]) / tag
     out_dir.mkdir(parents=True, exist_ok=True)
-    row = {"tag":tag, "seed":seed, "epochs":epochs,"tain_images":len(train_set),
+    row = {"tag":tag, "seed":seed, "epochs":epochs,"train_images":len(train_set),
            "test_images":len(test_set),"device":device.type,"train_seconds":seconds,
            "clean_test_accuracy":round(acc,4)}
     with open(out_dir/"clean_accuracy.csv","w",newline="") as f:
