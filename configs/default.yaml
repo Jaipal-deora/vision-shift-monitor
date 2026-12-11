@@ -1,4 +1,7 @@
 seed: 0
+data_dir: data
+checkpoint_dir: checkpoints
+results_dir: results
 model: {
   arch: resnet18,
   num_classes: 10

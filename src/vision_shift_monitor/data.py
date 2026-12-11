@@ -30,9 +30,9 @@ def get_cifar10(root:str,train:bool,subset:int|None=None) -> Dataset:
     ds = torchvision.datasets.CIFAR10(root,train=train,download=True,transform=tf)
     if subset:
         ds = Subset(ds,range(min(subset,len(ds))))
-    return None
+    return ds
 
 def make_loader(ds:Dataset, batch_size:int, shuffle:bool,seed:int,num_workers:int=2) -> DataLoader:
     g = torch.Generator().manual_seed(seed) # shuffle order fixed 
-    return DataLoader(ds,batch_size=batch_size,suffle=shuffle,generator=g,
+    return DataLoader(ds,batch_size=batch_size,shuffle=shuffle,generator=g,
                       num_workers=num_workers,pin_memory=torch.cuda.is_available())
