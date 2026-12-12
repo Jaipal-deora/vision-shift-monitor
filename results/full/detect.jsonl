@@ -1,0 +1,27 @@
+{"reference_accuracy": 0.9356, "msp": 0.00756, "mmd": 0.00076, "event": "calibrated", "level": "info", "timestamp": "2026-12-12T11:12:41.013455Z"}
+{"corruption": "clean", "severity": 0, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:13:17.443984Z"}
+{"corruption": "gaussian_noise", "severity": 1, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:13:51.545665Z"}
+{"corruption": "gaussian_noise", "severity": 2, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:14:25.641195Z"}
+{"corruption": "gaussian_noise", "severity": 3, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:14:59.692203Z"}
+{"corruption": "gaussian_noise", "severity": 4, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:15:36.121447Z"}
+{"corruption": "gaussian_noise", "severity": 5, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:16:10.592550Z"}
+{"corruption": "defocus_blur", "severity": 1, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:16:45.252595Z"}
+{"corruption": "defocus_blur", "severity": 2, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:17:22.509099Z"}
+{"corruption": "defocus_blur", "severity": 3, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:17:58.013006Z"}
+{"corruption": "defocus_blur", "severity": 4, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:18:46.189485Z"}
+{"corruption": "defocus_blur", "severity": 5, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:19:26.272336Z"}
+{"corruption": "fog", "severity": 1, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:20:05.539095Z"}
+{"corruption": "fog", "severity": 2, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:20:43.642016Z"}
+{"corruption": "fog", "severity": 3, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:21:22.270935Z"}
+{"corruption": "fog", "severity": 4, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:21:56.177193Z"}
+{"corruption": "fog", "severity": 5, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:22:29.001184Z"}
+{"corruption": "brightness", "severity": 1, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:23:01.674646Z"}
+{"corruption": "brightness", "severity": 2, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:23:34.276108Z"}
+{"corruption": "brightness", "severity": 3, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:24:07.816998Z"}
+{"corruption": "brightness", "severity": 4, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:24:41.216496Z"}
+{"corruption": "brightness", "severity": 5, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:25:14.933076Z"}
+{"corruption": "jpeg_compression", "severity": 1, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:25:47.295218Z"}
+{"corruption": "jpeg_compression", "severity": 2, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:26:19.520530Z"}
+{"corruption": "jpeg_compression", "severity": 3, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:26:51.661143Z"}
+{"corruption": "jpeg_compression", "severity": 4, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:27:23.979942Z"}
+{"corruption": "jpeg_compression", "severity": 5, "event": "scored", "level": "info", "timestamp": "2026-12-12T11:27:56.125178Z"}

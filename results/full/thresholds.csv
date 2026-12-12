@@ -1,0 +1,3 @@
+detector,alpha,threshold,reference_accuracy,batch_size,n_batches
+msp,0.05,0.007559528946876521,0.9356,500,200
+mmd,0.05,0.0007635697326819013,0.9356,500,200
