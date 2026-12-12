@@ -1,0 +1,13 @@
+detector,subset,n_batches,spearman,pearson
+msp,all,5200,0.972,0.877
+msp,brightness,1000,0.811,0.826
+msp,defocus_blur,1000,0.97,0.988
+msp,fog,1000,0.953,0.985
+msp,gaussian_noise,1000,0.749,0.895
+msp,jpeg_compression,1000,0.913,0.932
+mmd,all,5200,0.957,0.951
+mmd,brightness,1000,0.61,0.674
+mmd,defocus_blur,1000,0.955,0.993
+mmd,fog,1000,0.918,0.982
+mmd,gaussian_noise,1000,0.969,0.981
+mmd,jpeg_compression,1000,0.852,0.874

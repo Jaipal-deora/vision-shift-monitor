@@ -1,0 +1,3 @@
+detector,harm_threshold,n_harmful_batches,alarm_rate_on_harmful,n_harmless_shifted_batches,alarm_rate_on_harmless_shifted
+msp,0.05,2926,1.0,2074,0.324
+mmd,0.05,2926,1.0,2074,0.514
