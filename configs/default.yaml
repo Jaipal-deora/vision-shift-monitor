@@ -13,3 +13,17 @@ train: {
   momentum: 0.9,
   weight_decay: 5.0e-4
 }
+
+eval:
+  batch_size: 500
+cifar10c:
+  url: "https://zenodo.org/records/2535967/files/CIFAR-10-C.tar?download=1"
+  corruptions: [guassian_noise, defocus_blur, fog, brightness, jpeg_compression]
+  severities: [1,2,3,4,5]
+detect:
+  reference_end: 5000      # clean test images [0, 5000) are the reference
+  calib_end: 7500          # [5000, 7500) calibrate alarm thresholds
+  batch_size: 500          # images per "incoming batch"
+  n_batches: 200           # batches drawn per set; evaluation pool is [7500, 10000)
+  alpha: 0.05              # false-alarm rate on clean batches
+  mmd_ref_subsample: 1000  # reference embeddings used by the MMD detector
