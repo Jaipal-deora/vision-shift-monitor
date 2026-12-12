@@ -16,7 +16,7 @@ def all_sets(cfg:dict):
     return [("clean", 0)] + [(name, s) for name in c["corruptions"] for s in c["severities"]]
 
 def cache_path(cfg:dict, tag:str, name:str, severity:int) -> Path:
-    return Path(cfg["data_dir"]) / "cache" / "tag" / f"{name}_s{severity}.npz"
+    return Path(cfg["data_dir"]) / "cache" / tag / f"{name}_s{severity}.npz"
 
 def extract(model,images_uint8,device,batch_size):
     model.eval()
@@ -37,7 +37,7 @@ def extract_all(cfg:dict,tag:str) -> None:
 
     clean_x, clean_y = load_clean(cfg["data_dir"])
     for name, sev in tqdm(all_sets(cfg),desc="sets"):
-        path = cache_path(cfg,tag,sev)
+        path = cache_path(cfg,tag,name,sev)
         if path.exists():
             continue
         if name == "clean":

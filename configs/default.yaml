@@ -18,7 +18,7 @@ eval:
   batch_size: 500
 cifar10c:
   url: "https://zenodo.org/records/2535967/files/CIFAR-10-C.tar?download=1"
-  corruptions: [guassian_noise, defocus_blur, fog, brightness, jpeg_compression]
+  corruptions: [gaussian_noise, defocus_blur, fog, brightness, jpeg_compression]
   severities: [1,2,3,4,5]
 detect:
   reference_end: 5000      # clean test images [0, 5000) are the reference
